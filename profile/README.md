@@ -2,6 +2,8 @@
 
 Rust crates for the Open Engineering ecosystem.
 
+![Open Engineering Crates hero-banner.png](../assets/hero-banner.png)
+
 Open Engineering Crates is the home for Rust libraries, components, bindings, and reusable building blocks developed as part of Open Engineering.
 
 The organization provides the GitHub source and ownership boundary for crates that can be published through the Rust ecosystem and consumed using Cargo.
